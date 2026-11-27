@@ -107,7 +107,8 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 
 # 3. Download the dataset
-python script\download_data.py
+python script\download_data.py --sets fineweb_edu --max-docs 0
+python script\download_data.py --sets all
 
 # 4. Prepare a small dataset for testing
 python -m src.data.prepare --max-stories 50000
